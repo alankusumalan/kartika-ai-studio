@@ -328,28 +328,41 @@ elif halaman == "📚 Content Library":
 # HALAMAN ABOUT DEVELOPER
 # ==========================================
 
+
 elif halaman == "👤 About Developer":
 
     st.title("👤 About Developer")
 
-    st.subheader(NAMA_DEVELOPER)
+    st.subheader("Kusuma co")
 
-    st.write(
-        "Saya seorang AI Engineer "
-        "dan membangun Kartika AI sebagai "
-        "proyek portofolio pribadi."
+    st.markdown(
+        "**Aspiring AI Engineer | "
+        "Python & Generative AI Enthusiast**"
     )
 
     st.write(
-        "Kartika AI dikembangkan menggunakan "
-        "Python, Streamlit, Groq API, dan LLM."
+        "Saya adalah calon AI Engineer yang sedang "
+        "belajar Python, Large Language Model (LLM), "
+        "dan pengembangan aplikasi AI."
+    )
+
+    st.write(
+        "Saya membangun Kartika AI Studio sebagai "
+        "proyek portofolio pribadi untuk menerapkan "
+        "integrasi Groq API, prompt engineering, "
+        "dan pengembangan antarmuka Streamlit."
     )
 
     st.info(
-        "Proyek ini terus dikembangkan "
-        "sebagai bagian dari perjalanan "
-        "belajar AI Engineering."
+        "Kartika AI terus saya kembangkan sebagai "
+        "bagian dari perjalanan belajar AI Engineering."
     )
+
+    st.markdown(
+        "**Tech Stack:** Python • Streamlit • "
+        "Groq API • GPT-OSS • JSON"
+    )
+
 
 
 # FOOTER
